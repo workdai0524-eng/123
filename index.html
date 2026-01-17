@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的TG小程序</title>
+</head>
+<body>
+  <h1>歡迎使用我的 Telegram Web App</h1>
+  <p>這是第一個簡單的小程序示範</p>
+  <button onclick="closeWebApp()">關閉小程序</button>
+
+  <script>
+    function closeWebApp() {
+      if (window.Telegram.WebApp) {
+        Telegram.WebApp.close();
+      } else {
+        alert("這個網頁不是在 Telegram 打開的哦！");
+      }
+    }
+  </script>
+</body>
+</html>
